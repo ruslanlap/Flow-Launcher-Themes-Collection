@@ -45,7 +45,7 @@ This README aggregates theme submissions shared in the [Flow Launcher Theme Gall
 | 37 | **This Theme is for Flow launcher** | This Theme is for Flow launcher.xaml | [Download](https://github.com/ImNotVarun/Hacker_Theme) | ImNotVarun | ✅ |
 | 38 | **to download this ->** | to download this ->.xaml | [Download](https://github.com/Babayoboy/GOODENOUGH) | Babayoboy | ✅ |
 | 39 | **Tokyo Night & Tokyo Night Storm** | Tokyo Night & Tokyo Night Storm.xaml | [Download](https://github.com/SoraTenshi/FlowLauncher-TokyoNight) | SoraTenshi | ✅ |
-| 40 | **VeryBlack (Windows Colors)** | VeryBlack (Windows Colors).xaml | [Download](https://github.com/DebugBoard/BloodMoon) | DebugBoard | ✅ |
+| 40 | **VeryBlack (Windows Colors)** | VeryBlack (Windows Colors).xaml | [Download](https://github.com/DebugBoard/BloodMoon) | debugBoard | ✅ |
 | 41 | **Violet is a theme for Flow Launcher.** | Violet.xaml | [Download](https://github.com/eliaszon/Violet.flow) | eliaszon | ✅ |
 | 42 | **☁️ Fluent Blur** | ☁️ Fluent Blur.xaml | [Download](https://github.com/Arcticn/FluentBlur.flow) | Arcticn | ✅ |
 | 43 | **✨ How to Submit Your Theme to the Flow Launcher Theme Collection** | %7Btheme%7D.xaml | [Download](https://github.com/ruslanlap/Flow-Launcher-Themes-Collection?tab=readme-ov-file) | ruslanlap | ✅ |
